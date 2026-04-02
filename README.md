@@ -1,5 +1,6 @@
-## Hi there 👋
-
+Siddhima Singh
+BTech (AI/ML)
+I aim to build projects in AI/ML, improve coding skills, and prepare for top-tier internships.
 <!--
 **siddhimasingh111/siddhimasingh111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
